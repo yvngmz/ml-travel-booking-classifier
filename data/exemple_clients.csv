@@ -1,0 +1,11 @@
+genre,destination_preferee,nb_voyages,revenu_estime,frequence_annuelle,age,revenu_par_voyage,voyages_par_an,categorie_age,is_client_fidele,destination_populaire,frequence_cat,nom,email
+Femme,Paris,5,3500,2,35,700,2.5,Adulte,True,True,Moyenne,Marie Dupont,marie.dupont@email.com
+Homme,Rome,3,2800,1,28,933,1.8,Jeune,False,True,Rare,Jean Martin,jean.martin@email.com
+Femme,Bangkok,8,4200,3,42,525,3.2,Adulte,True,False,Fréquente,Sophie Bernard,sophie.bernard@email.com
+Homme,New York,2,2200,1,25,1100,1.2,Jeune,False,True,Rare,Pierre Durand,pierre.durand@email.com
+Femme,Istanbul,6,3800,2,38,633,2.8,Adulte,True,False,Moyenne,Claire Moreau,claire.moreau@email.com
+Homme,Tokyo,4,3200,2,45,800,2.1,Adulte,False,False,Moyenne,Antoine Rousseau,antoine.rousseau@email.com
+Femme,Barcelone,7,4100,3,32,586,3.5,Adulte,True,False,Fréquente,Isabelle Petit,isabelle.petit@email.com
+Homme,Le Caire,1,1800,0,22,1800,0.5,Jeune,False,False,Rare,Lucas Robert,lucas.robert@email.com
+Femme,Paris,9,5200,4,55,578,4.2,Senior,True,True,Fréquente,Nathalie Simon,nathalie.simon@email.com
+Homme,Rome,3,2600,1,29,867,1.7,Jeune,False,True,Rare,Maxime Michel,maxime.michel@email.com 
